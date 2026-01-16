@@ -1,0 +1,35 @@
+.container {
+  width: 10rem;
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  place-items: center;
+}
+
+.dot {
+  width: 4.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #000000;
+  opacity: 0;
+  animation: pop 300ms cubic-bezier(1, 0.346, 0.202, 0.9) forwards;
+}
+
+.delay0 {
+  animation-delay: 0ms;
+}
+
+.delay100 {
+  animation-delay: 300ms;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

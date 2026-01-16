@@ -1,0 +1,16 @@
+.container {
+  width: 11.25rem; // w-45 = 45 * 0.25rem
+  aspect-ratio: 1;
+
+  border: 1px solid #030712; // border-gray-950 相当
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner {
+  max-width: 100%;
+  max-height: 100%;
+}
